@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Service - {{ name }}{% endblock %}
+
+{% block body %}
+    <h1>Service : {{ name }}</h1>
+
+    <p>
+        <a href="{{ path('app_service_go_home') }}">Retour à l'accueil</a>
+    </p>
+{% endblock %}
